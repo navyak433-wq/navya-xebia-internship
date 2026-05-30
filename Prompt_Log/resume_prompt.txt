@@ -1,0 +1,10 @@
+I am a computer science student.
+
+Create a simple Python Resume Analyzer that can:
+1. Extract skills from resume text.
+2. Compare them with required skills.
+3. Calculate a resume score.
+4. Show missing skills.
+5. Display a simple rating.
+
+Use beginner-friendly Python code with comments and clear output.
